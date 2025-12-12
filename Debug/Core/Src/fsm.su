@@ -1,0 +1,11 @@
+fsm.c:28:13:lcd_update_line	24	static
+fsm.c:39:6:lcd_show_auto_mode	56	static
+fsm.c:52:6:lcd_show_config	64	static
+fsm.c:75:13:setModuleLED	24	static
+fsm.c:105:6:setTrafficLED	40	static
+fsm.c:127:6:enterState	32	static
+fsm.c:136:6:check_button	24	static
+fsm.c:206:13:mode_normal	24	static
+fsm.c:260:13:blinkLED	40	static
+fsm.c:283:6:Task_FSM	8	static
+fsm.c:291:6:Task_BlinkLED	8	static

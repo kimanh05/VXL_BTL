@@ -1,0 +1,6 @@
+scheduler.c:26:13:wheel_insert	16	static
+scheduler.c:33:6:SCH_Init	16	static
+scheduler.c:54:6:SCH_Update	32	static
+scheduler.c:87:6:SCH_Dispatch_Tasks	16	static
+scheduler.c:104:9:SCH_Add_Task	32	static
+scheduler.c:131:9:SCH_Delete_Task	16	static
